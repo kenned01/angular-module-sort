@@ -1,0 +1,49 @@
+{
+  "name": "gulp-angular-module-sort",
+  "version": "1.0.0",
+  "description": "Modern replacement for gulp-angular-filesort using Babel parser",
+  "keywords": [
+    "gulp",
+    "angularjs",
+    "angular",
+    "sort",
+    "modules",
+    "dependencies"
+  ],
+  "license": "MIT",
+  "author": "Kenned Mena",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenned01/angular-module-sort.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kenned01/angular-module-sort/issues"
+  },
+  "homepage": "https://github.com/kenned01/angular-module-sort#readme",
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "dependencies": {
+    "@babel/parser": "^7.28.0",
+    "@babel/traverse": "^7.28.0",
+    "plugin-error": "^2.0.1",
+    "through2": "^4.0.2",
+    "vinyl": "^3.0.0"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "mocha": "^11.0.0",
+    "chai": "^5.1.1",
+    "nyc": "^17.1.0"
+  },
+  "scripts": {
+    "test": "mocha",
+    "coverage": "nyc mocha"
+  }
+}
